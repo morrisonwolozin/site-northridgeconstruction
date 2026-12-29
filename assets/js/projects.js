@@ -272,7 +272,7 @@ export const projects = [
   {
     id: 13,
     priority: 9,
-    name: 'Duplex Renovation & Additions',
+    name: 'Duplex Renovation & Additions - Green and Healthy Maine Homes 2026 Award Winner',
     type: 'renovation',
     status: 'completed',
     year: 2025,
@@ -282,7 +282,7 @@ export const projects = [
     bathrooms: 3,
     featured: false,
     drawing: 'assets/img/portfolio/renovation-addition-belfast-hero-bw.webp',
-    delivery_url: null,
+    delivery_url: 'https://358highstreet.com/project-cost',
     gallery: [ 
       { src: 'assets/img/portfolio/renovation-addition-belfast-00.webp', caption: 'north elevation, June, 2026' },
       { src: 'assets/img/portfolio/renovation-addition-belfast-01.webp', caption: 'north elevation, August 2026' },
