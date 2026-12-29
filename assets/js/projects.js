@@ -22,7 +22,7 @@ export const projects = [
   {
     id: 1,
     priority: 2,
-    name: 'Modern Raised Bungalow',
+    name: 'Modern Raised Cottage',
     status: 'current',
     type: 'new-construction',
     year: 2026,
