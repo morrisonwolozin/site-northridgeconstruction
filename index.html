@@ -437,7 +437,7 @@
 <section id="hero">
   <!-- Slides — src paths match existing asset structure -->
   <div class="hero-slide active" style="background-image:url('assets/img/portfolio/modern-cottage-south-thomaston-00.webp')"></div>
-  <div class="hero-slide" style="background-image:url('assets/img/portfolio/modern-bungalow-camden-00.webp')"></div>
+  <div class="hero-slide" style="background-image:url('assets/img/portfolio/scandanavian-barn-camden-00.webp')"></div>
   <div class="hero-slide" style="background-image:url('assets/img/portfolio/greek-revival-belfast-00.webp')"></div>
   <div class="hero-slide" style="background-image:url('assets/img/portfolio/modern-ranch-lincolnville-00.webp')"></div>
   <div class="hero-slide" style="background-image:url('assets/img/portfolio/modern-colonial-lincolnville-00.webp')"></div>
@@ -568,10 +568,10 @@
         <p style="font-size:0.75rem;letter-spacing:0.08em;text-transform:uppercase;color:#3d6b5a;font-weight:600;">View Estimate →</p>
       </a>
 
-      <a href="delivery/01-bungalow-camden-estimate.html" target="_blank" class="reveal group" style="background:#faf9f7;padding:2rem;text-decoration:none;transition:background 0.2s ease;display:block;" onmouseover="this.style.background='#f0f2ef'" onmouseout="this.style.background='#faf9f7'">
+      <a href="delivery/01-scandanavian-barn-camden-estimate.html" target="_blank" class="reveal group" style="background:#faf9f7;padding:2rem;text-decoration:none;transition:background 0.2s ease;display:block;" onmouseover="this.style.background='#f0f2ef'" onmouseout="this.style.background='#faf9f7'">
         <p style="font-size:0.65rem;letter-spacing:0.12em;text-transform:uppercase;color:#6b7f78;margin-bottom:0.75rem;">New Construction · 2026</p>
         <h3 style="font-family:'Lora',serif;font-size:1.2rem;font-weight:600;color:#1e2a26;margin-bottom:0.5rem;">1,000 SF Home — Camden, ME</h3>
-        <p style="font-size:0.85rem;color:#3a4a44;line-height:1.6;margin-bottom:1.25rem;">Complete trade-by-trade building estimate for a high-performance new construction home.</p>
+        <p style="font-size:0.85rem;color:#3a4a44;line-height:1.6;margin-bottom:1.25rem;">Complete trade-by-trade building estimate for this net zero new construction residence.</p>
         <p style="font-size:0.75rem;letter-spacing:0.08em;text-transform:uppercase;color:#3d6b5a;font-weight:600;">View Estimate →</p>
       </a>
 
@@ -1111,7 +1111,7 @@ projectsGrid.forEach(project => {
   card.innerHTML = `
     <img
       src="${project.drawing}"
-      alt="${project.name} — ${project.location}"
+      alt="${project.location} — ${project.name}"
       loading="lazy"
       onerror="this.style.display='none';this.nextElementSibling.style.display='flex';"
     />
@@ -1170,7 +1170,7 @@ projectsGrid.forEach(project => {
     heroA.href                  = project.drawing;
     heroA.className             = 'glightbox';
     heroA.dataset.gallery       = galleryId;
-    heroA.dataset.title         = `${project.name} — ${project.location}`;
+    heroA.dataset.title         = `${project.location} — ${project.name}`;
     heroA.dataset.description   = `${project.year}`;
     anchors.appendChild(heroA);
 
@@ -1179,7 +1179,7 @@ projectsGrid.forEach(project => {
       a.href                  = img.src;
       a.className             = 'glightbox';
       a.dataset.gallery       = galleryId;
-      a.dataset.title         = `${project.name} — ${project.location}`;
+      a.dataset.title         = `${project.location} — ${project.name}`;
       a.dataset.description   = img.caption || '';
       anchors.appendChild(a);
     });
